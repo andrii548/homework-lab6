@@ -158,7 +158,7 @@ class JsonFileHandler:
             data.update(new_data)
 
         else:
-            raise FileCorrupted("Unsuported JSON structure, must be list or dictionary.")
+            raise FileCorrupted("Unsupported JSON structure, must be list or dictionary.")
 
         self.write_file(data)
 
